@@ -1,8 +1,4 @@
-Here is a polished, professional `README.md` template standard for a modern frontend project. All references to the automated builder have been removed, and the language has been updated to reflect standard developer workflows.
-
-
-
-Project Name
+SmartLink
 
 A modern, responsive web application built with React and TypeScript. 
 
